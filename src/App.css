@@ -1,0 +1,34 @@
+.App {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.App .header {
+  width: 100%;
+  height: 60px;
+  padding: 8px 8px 8px 16px;
+  box-sizing: border-box;
+  background: rgb(1, 3, 92);
+  font-size: 1.2em;
+  line-height: 44px;
+  color: white;
+}
+
+#react-modal-body-container {
+  background-color: blanchedalmond;
+}
+
+.wabble
+{
+  background-color: red;
+}
+
+.CustomModal-container {
+  color:green
+}
+
+.CustomModal .footer{
+background-color: blueviolet!important;
+}
